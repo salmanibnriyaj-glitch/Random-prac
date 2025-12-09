@@ -1,0 +1,11 @@
+*{
+      font-family: "Poppins", sans-serif;
+
+}
+.container{
+    max-width: 1020px;
+    margin: auto;
+}
+.gradian-color{
+    background: linear-gradient(145.20deg, rgba(99, 102, 241, 1),rgba(79, 70, 229, 1) 100%);
+}
